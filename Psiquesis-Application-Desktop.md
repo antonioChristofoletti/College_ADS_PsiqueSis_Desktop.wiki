@@ -1,5 +1,3 @@
-# Psiquesis Application Desktop
-
 ## Introdution
 
 This application was developed with the language Java to a semester project in the college with some colleagues, but this application was developed by me and the others parts of the project was completed by my friends. 
