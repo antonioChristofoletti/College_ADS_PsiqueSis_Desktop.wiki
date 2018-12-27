@@ -6,3 +6,7 @@ This application was developed with the language Java to a semester project in t
 
 The idea from the project was create a system to help the daily work of professionals in a psychiatric clinic. So, it's possible to control the following modules system: users, patients, history users and others main important information in a clinic.
 
+The system requirements was obtained from a real doctor who control a clinic. You can see more about this in the paper below (unfortunately is in portuguese).
+
+
+
